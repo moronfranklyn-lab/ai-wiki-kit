@@ -1,0 +1,11 @@
+private/
+memory/
+raw/
+.env*
+*.pem
+*.key
+*.log
+.obsidian/
+.DS_Store
+__pycache__/
+90-工具缓存/
