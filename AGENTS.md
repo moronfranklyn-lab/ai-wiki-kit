@@ -10,3 +10,7 @@
 5. 结束时用 [[templates/经验卡]] 区分成功和失败，在私有副本中登记经确认的索引和 [[CHANGELOG]]。不复制凭据，不自动发消息。检查只读，修复另行授权。
 
 已有库参照 [[UPGRADE]] 逐项合并。
+
+试用前读 [[docs/architecture]] 和 [[docs/入口]]。向其他人介绍用 [[SHARE]]；新库按 [[docs/start]] 开始，已有库先看 [[UPGRADE]]。
+
+返回 [[README]] 查看全部使用方式。

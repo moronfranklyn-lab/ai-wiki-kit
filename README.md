@@ -1,4 +1,4 @@
-# AI Wiki Kit
+# AI Wiki Kit · 2.2 试用版
 
 > 摘要：把解决过的问题写进 Markdown，让 AI 下次先找到那条经验。
 > 状态：在用　｜　维护：人工
@@ -11,7 +11,13 @@
 
 AI Wiki Kit 把项目经验保存在你能打开、修改和带走的 Markdown 文件里。你给经验加上平时会说的关键词，助手就有了回查入口。遇到失败，先看上次验证过什么、哪些条件发生了变化，再决定下一步。
 
-[下载最新文档与示例](https://github.com/moronfranklyn-lab/ai-wiki-kit/archive/refs/heads/main.zip) · [已有 Wiki 原位升级](UPGRADE.md) · [版本变化](CHANGELOG.md)
+[下载最新文档与示例](https://github.com/moronfranklyn-lab/ai-wiki-kit/archive/refs/heads/preview/wiki-2.2.zip) · [已有 Wiki 原位升级](UPGRADE.md) · [版本变化](CHANGELOG.md)
+
+## 2.2 试用入口
+
+[给其他人分享](SHARE.md) · [六层架构与实际能力](docs/architecture.md) · [已有库升级与回滚](UPGRADE.md)
+
+现在可在已有库的副本中试用升级脚本。先预览目标，再按授权追加规则入口，保留原来目录和索引。已有库的独立工具目录有自己的 [使用入口](docs/入口.md)。下文演示直接运行本仓库的方式。上方版本徽章指向稳定版。
 
 ## 同一个问题，两种处理方式
 

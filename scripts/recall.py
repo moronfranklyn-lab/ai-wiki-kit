@@ -14,6 +14,8 @@ def lookup(query, root=ROOT, failure=False, demo=False):
     if failure or any(w in query for w in ("失败", "报错", "又错", "failed")):
         lines.append(FAIL)
     catalog = root / ("examples" if demo else "private") / "cards.json"
+    if not demo and Path(__file__).resolve().parent.name == "AI-Wiki-Kit-2.2":
+        catalog = root / "AI-Wiki-Kit-2.2/cards.json"
     if catalog.is_file() and catalog.resolve().is_relative_to(root):
         matches = []
         for card in json.loads(catalog.read_text(encoding="utf-8")):
@@ -26,7 +28,7 @@ def lookup(query, root=ROOT, failure=False, demo=False):
         for _, name, status in sorted(matches, reverse=True)[:3]:
             lines.append(f"候选资料 [{status}] {name}，核对范围和最近更正后再用。")
     if not lines or lines == [FAIL]:
-        lines.append("没有直接命中，先查 00-首页/索引.md 和近期交接。")
+        lines.append("没有直接命中，先查本项目索引和近期交接。")
     return "\n".join(lines)
 
 
